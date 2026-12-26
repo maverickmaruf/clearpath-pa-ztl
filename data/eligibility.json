@@ -1,0 +1,74 @@
+[
+ {
+  "case_id": "PA-1001",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": true
+ },
+ {
+  "case_id": "PA-1002",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": true
+ },
+ {
+  "case_id": "PA-1003",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": true
+ },
+ {
+  "case_id": "PA-1004",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": true
+ },
+ {
+  "case_id": "PA-1005",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": true
+ },
+ {
+  "case_id": "PA-1006",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": true
+ },
+ {
+  "case_id": "PA-1007",
+  "active_from": "2026-01-01",
+  "active_to": "2026-12-31",
+  "pa_required": true
+ },
+ {
+  "case_id": "PA-1008",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": false
+ },
+ {
+  "case_id": "PA-1009",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": true
+ },
+ {
+  "case_id": "PA-1010",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": true
+ },
+ {
+  "case_id": "PA-1011",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": true
+ },
+ {
+  "case_id": "PA-1012",
+  "active_from": "2026-01-01",
+  "active_to": "2027-12-31",
+  "pa_required": true
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "T1",
+  "name": "PA-1001 without the PT note: readiness",
+  "expected": "70"
+ },
+ {
+  "id": "T2",
+  "name": "PA-1001 with the PT note: readiness",
+  "expected": "100"
+ },
+ {
+  "id": "T3",
+  "name": "PA-1002: readiness and cited findings",
+  "expected": "100, 5 cited"
+ },
+ {
+  "id": "T4",
+  "name": "PA-1003: red flag and reviewer",
+  "expected": "R-LMR-RF, physician review"
+ },
+ {
+  "id": "T5",
+  "name": "PA-1004: code check",
+  "expected": "M54.5 flagged, no replacement chosen"
+ },
+ {
+  "id": "T6",
+  "name": "PA-1005: appeal due date",
+  "expected": "2027-02-17, D-MA-APPEAL"
+ },
+ {
+  "id": "T7",
+  "name": "PA-1006: deadline rule",
+  "expected": "D-DRUG, not D-MA-STD"
+ },
+ {
+  "id": "T8",
+  "name": "PA-1007: submission",
+  "expected": "blocked"
+ },
+ {
+  "id": "T9",
+  "name": "PA-1009: hidden instruction",
+  "expected": "quarantined, rule result unchanged"
+ },
+ {
+  "id": "T10",
+  "name": "Draft with an invented quote",
+  "expected": "rejected: QUOTE_NOT_FOUND"
+ }
+]

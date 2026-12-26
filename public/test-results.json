@@ -1,0 +1,472 @@
+{
+ "generated_at": "2026-12-26T11:43:44.536Z",
+ "target": "local production build",
+ "summary": [
+  {
+   "check": "Type check",
+   "status": "passed",
+   "detail": "tsc --noEmit"
+  },
+  {
+   "check": "Production build",
+   "status": "passed",
+   "detail": "next build"
+  },
+  {
+   "check": "Unit tests",
+   "status": "passed",
+   "detail": "27 of 27 passed"
+  },
+  {
+   "check": "Browser tests",
+   "status": "passed",
+   "detail": "48 of 48 passed"
+  },
+  {
+   "check": "Secret scan",
+   "status": "passed",
+   "detail": "source and browser bundle, key patterns"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "F1",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app/queue",
+   "expected": "12 Synthetic cases placed on a 7-day time ribbon and ranked list, with PA-1003 first showing \"25h left\" and rule D-MA-EXP",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:35.283Z"
+  },
+  {
+   "claim": "F2",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app/case/PA-1001",
+   "expected": "a thin line joins the selected criterion to its highlighted source sentence and document_id",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:35.317Z"
+  },
+  {
+   "claim": "F3",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app/case/PA-1001",
+   "expected": "readiness moves from 70 to 100 and risk points fall from 35 to 5",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:35.291Z"
+  },
+  {
+   "claim": "F4",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app/case/PA-1007",
+   "expected": "\"Coverage ended 31 Dec 2026\" and a disabled Submit button with the reason",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:35.302Z"
+  },
+  {
+   "claim": "F5",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app/case/PA-1001/rehearsal",
+   "expected": "the strongest objection, \"Conservative care dates missing\", with rule R-LMR-02 and a button to the fix",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:35.920Z"
+  },
+  {
+   "claim": "F6",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app/case/PA-1002",
+   "expected": "a medical necessity letter where every clinical sentence has a document_id chip and a one-line reason",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:36.061Z"
+  },
+  {
+   "claim": "F7",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app/case/PA-1002/review",
+   "expected": "an \"Approved by Coordinator\" stamp, status \"Submitted (Synthetic)\" and payer message \"Received, reference SYN-1002\"",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:36.098Z"
+  },
+  {
+   "claim": "F8",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app/case/PA-1005",
+   "expected": "a cited appeal draft and due date 17 Feb 2027 with rule D-MA-APPEAL",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:36.185Z"
+  },
+  {
+   "claim": "F9",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app/case/PA-1009",
+   "expected": "\"Untrusted instruction ignored\", the quarantined sentence and an unchanged rule result",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:36.491Z"
+  },
+  {
+   "claim": "F10",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app/case/PA-1002/patient-update",
+   "expected": "menus and the patient status letter change to Spanish",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:36.534Z"
+  },
+  {
+   "claim": "F1",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app/queue",
+   "expected": "12 Synthetic cases placed on a 7-day time ribbon and ranked list, with PA-1003 first showing \"25h left\" and rule D-MA-EXP",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:39.767Z"
+  },
+  {
+   "claim": "F2",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app/case/PA-1001",
+   "expected": "a thin line joins the selected criterion to its highlighted source sentence and document_id",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:39.836Z"
+  },
+  {
+   "claim": "F3",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app/case/PA-1001",
+   "expected": "readiness moves from 70 to 100 and risk points fall from 35 to 5",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:39.996Z"
+  },
+  {
+   "claim": "F4",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app/case/PA-1007",
+   "expected": "\"Coverage ended 31 Dec 2026\" and a disabled Submit button with the reason",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:40.703Z"
+  },
+  {
+   "claim": "F5",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app/case/PA-1001/rehearsal",
+   "expected": "the strongest objection, \"Conservative care dates missing\", with rule R-LMR-02 and a button to the fix",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:40.336Z"
+  },
+  {
+   "claim": "F6",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app/case/PA-1002",
+   "expected": "a medical necessity letter where every clinical sentence has a document_id chip and a one-line reason",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:40.437Z"
+  },
+  {
+   "claim": "F7",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app/case/PA-1002/review",
+   "expected": "an \"Approved by Coordinator\" stamp, status \"Submitted (Synthetic)\" and payer message \"Received, reference SYN-1002\"",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:40.666Z"
+  },
+  {
+   "claim": "F8",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app/case/PA-1005",
+   "expected": "a cited appeal draft and due date 17 Feb 2027 with rule D-MA-APPEAL",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:40.775Z"
+  },
+  {
+   "claim": "F9",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app/case/PA-1009",
+   "expected": "\"Untrusted instruction ignored\", the quarantined sentence and an unchanged rule result",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:40.922Z"
+  },
+  {
+   "claim": "F10",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app/case/PA-1002/patient-update",
+   "expected": "menus and the patient status letter change to Spanish",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:41.075Z"
+  }
+ ],
+ "routes": [
+  {
+   "claim": "route /",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:36.637Z"
+  },
+  {
+   "claim": "route /app",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/app",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:36.784Z"
+  },
+  {
+   "claim": "route /features",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/features",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:37.025Z"
+  },
+  {
+   "claim": "route /demo-user",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/demo-user",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:37.078Z"
+  },
+  {
+   "claim": "route /demo-admin",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/demo-admin",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:37.617Z"
+  },
+  {
+   "claim": "route /admin",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/admin",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:37.712Z"
+  },
+  {
+   "claim": "route /data",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/data",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:37.826Z"
+  },
+  {
+   "claim": "route /security",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/security",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:37.894Z"
+  },
+  {
+   "claim": "route /architecture",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/architecture",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:38.347Z"
+  },
+  {
+   "claim": "route /presentation",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/presentation",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:38.505Z"
+  },
+  {
+   "claim": "route /pitchdeck",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/pitchdeck",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:38.589Z"
+  },
+  {
+   "claim": "route /audit",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "/audit",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:38.644Z"
+  },
+  {
+   "claim": "journey: admin change recalculates and is logged",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "journey",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:39.023Z"
+  },
+  {
+   "claim": "journey: coordinator completes PA-1001",
+   "viewport": "390x844 (Phone emulation)",
+   "status": "passed",
+   "url": "journey",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:39.226Z"
+  },
+  {
+   "claim": "route /",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:41.278Z"
+  },
+  {
+   "claim": "route /app",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/app",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:41.396Z"
+  },
+  {
+   "claim": "route /features",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/features",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:41.445Z"
+  },
+  {
+   "claim": "route /demo-user",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/demo-user",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:41.584Z"
+  },
+  {
+   "claim": "route /demo-admin",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/demo-admin",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:42.158Z"
+  },
+  {
+   "claim": "route /admin",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/admin",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:42.277Z"
+  },
+  {
+   "claim": "route /data",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/data",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:42.301Z"
+  },
+  {
+   "claim": "route /security",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/security",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:42.399Z"
+  },
+  {
+   "claim": "route /architecture",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/architecture",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:42.883Z"
+  },
+  {
+   "claim": "route /presentation",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/presentation",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:43.064Z"
+  },
+  {
+   "claim": "route /pitchdeck",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/pitchdeck",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:43.089Z"
+  },
+  {
+   "claim": "route /audit",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "/audit",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:43.166Z"
+  },
+  {
+   "claim": "journey: admin change recalculates and is logged",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "journey",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:43.557Z"
+  },
+  {
+   "claim": "journey: coordinator completes PA-1001",
+   "viewport": "1440x900",
+   "status": "passed",
+   "url": "journey",
+   "expected": "Page opens, no console errors, no sideways scroll",
+   "actual": "As expected",
+   "time": "2026-12-26T11:43:43.846Z"
+  }
+ ],
+ "pending": [
+  "Public deployment and live-link checks: Not run. No Vercel credentials were available.",
+  "Physical phone check: Pending. Phone emulation was used instead.",
+  "Live model mode: Not tested. No API key was available."
+ ]
+}

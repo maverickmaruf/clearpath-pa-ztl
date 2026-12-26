@@ -1,0 +1,26 @@
+'use client';
+import { useState } from 'react';
+import goldenJ from '@/data/golden.json';
+import { biasCheck, golden } from '@/lib/engine';
+import { log, resetAll, useStore, verify } from '@/lib/store';
+import { useResults } from '@/components/results';
+import { Button, Card, Skeleton, Stat } from '@/components/ui';
+const uniq = (x: string[]) => [...new Set(x)].sort();
+export default function Audit() {
+  const s = useStore(), r = useResults(), [f, setF] = useState({ case_id: '', role: '', action: '' }), [msg, setMsg] = useState('');
+  const [ai, setAi] = useState<{ id: string; name: string; expected: string; actual: string; pass: boolean; ms: string }[] | null>(null), [bias] = useState(biasCheck);
+  if (!s) return <><h1>Audit</h1><Skeleton /></>;
+  const list = s.audit.filter(e => (!f.case_id || e.case_id === f.case_id) && (!f.role || e.role === f.role) && (!f.action || e.action === f.action));
+  const run = () => { const out = goldenJ.map(g => { const t = performance.now(); let actual; try { actual = golden(g.id); } catch (x) { actual = String(x); } return { ...g, actual, pass: actual === g.expected, ms: (performance.now() - t).toFixed(1) }; }); setAi(out); log('-', 'run_ai_checks', `${out.filter(x => x.pass).length} of ${out.length} passed; Offline extractor`); };
+  const csv = () => { const cell = (v: string) => `"${(/^[=+@-]./.test(v) ? "'" : '') + v.replace(/"/g, '""')}"`; const url = URL.createObjectURL(new Blob([['time', 'case_id', 'role', 'action', 'detail', 'prev', 'hash'].join() + '\n' + list.map(e => [e.time, e.case_id, e.role, e.action, e.detail, e.prev, e.hash].map(cell).join()).join('\n')], { type: 'text/csv' })); const a = document.createElement('a'); a.href = url; a.download = 'clearpath-audit.csv'; a.click(); URL.revokeObjectURL(url); };
+  return <><h1>Audit</h1>
+    <Card title="AI checks"><p>Ten Synthetic test cases with fixed expected answers. These run the offline extractor, the rules and the Checker. They do not score the live model.</p><Button primary onClick={run}>Run AI checks</Button>
+      {ai && <><p role="status"><strong>{ai.filter(x => x.pass).length} of {ai.length} passed</strong></p><div className="scroll"><table><thead><tr><th>Test</th><th>Expected</th><th>Actual</th><th>Result</th><th>Mode</th><th>Duration</th></tr></thead><tbody>{ai.map(x => <tr key={x.id}><td>{x.id}. {x.name}</td><td>{x.expected}</td><td>{x.actual}</td><td><Stat ok={x.pass}>{x.pass ? 'Pass' : 'Fail'}</Stat></td><td>Offline extractor</td><td>{x.ms} ms</td></tr>)}</tbody></table></div></>}</Card>
+    <Card title="Event trail"><p className="small">Browser-held logs are tamper-evident, not tamper-proof. Note text and secrets are never logged.</p>
+      <div className="row">{(['case_id', 'role', 'action'] as const).map(k => <label key={k}>{{ case_id: 'Case', role: 'Role', action: 'Action' }[k]} <select value={f[k]} onChange={e => setF({ ...f, [k]: e.target.value })}><option value="">All</option>{uniq(s.audit.map(e => e[k])).map(x => <option key={x}>{x}</option>)}</select></label>)}</div>
+      <div className="row"><Button onClick={async () => setMsg(await verify(s.audit))}>Verify trail</Button><Button disabled={!list.length} onClick={csv}>Export CSV</Button><Button onClick={resetAll}>Reset demo</Button><span role="status">{msg}</span></div>
+      {list.length ? <div className="scroll"><table><thead><tr><th>Time (UTC)</th><th>Case</th><th>Role</th><th>Action</th><th>Detail</th><th>Hash</th></tr></thead><tbody>{list.slice(-60).reverse().map(e => <tr key={e.hash}><td>{e.time.slice(0, 19).replace('T', ' ')}</td><td>{e.case_id}</td><td>{e.role}</td><td>{e.action}</td><td>{e.detail}</td><td><code>{e.hash.slice(0, 10)}</code></td></tr>)}</tbody></table></div> : <p>No events yet</p>}</Card>
+    <Card title="Bias check"><p>The same clinical facts with only age, sex or language wording changed. Computed on this page now: {bias.filter(b => b.match).length} of {bias.length} pairs match.</p><div className="scroll"><table><thead><tr><th>Change</th><th>Note A</th><th>Note B</th><th>Readiness</th><th>Rule results</th></tr></thead><tbody>{bias.map(b => <tr key={b.a}><td>{b.kind}</td><td>{b.a}</td><td>{b.b}</td><td>{b.scoreA} and {b.scoreB}</td><td><Stat ok={b.match}>{b.match ? 'Match' : 'Differ'}</Stat></td></tr>)}</tbody></table></div></Card>
+    <Card title="Build test results">{r === undefined ? <Skeleton /> : !r ? <p>No events yet</p> : <><p>Recorded {r.generated_at.slice(0, 19).replace('T', ' ')} UTC against {r.target}.</p><ul>{r.summary.map(x => <li key={x.check}><Stat ok={x.status === 'passed'}>{x.check}: {x.status}</Stat> {x.detail}</li>)}</ul>{r.pending.map(x => <p key={x} className="gap">{x}</p>)}
+      <details><summary>Claim and route checks ({r.claims.length + r.routes.length})</summary><div className="scroll"><table><thead><tr><th>Check</th><th>Time (UTC)</th><th>URL</th><th>Viewport</th><th>Expected</th><th>Actual</th><th>Status</th></tr></thead><tbody>{[...r.claims, ...r.routes].map((x, i) => <tr key={i}><td>{x.claim}</td><td>{x.time.slice(0, 19).replace('T', ' ')}</td><td>{x.url}</td><td>{x.viewport}</td><td>{x.expected}</td><td>{x.actual}</td><td>{x.status}</td></tr>)}</tbody></table></div></details></>}</Card></>;
+}

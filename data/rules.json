@@ -1,0 +1,200 @@
+[
+ {
+  "rule_id": "R-LMR-01",
+  "version": "1.0",
+  "service_code": "72148",
+  "criterion": "Symptoms for 6 weeks or more",
+  "weight": 25,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "R-LMR-02",
+  "version": "1.0",
+  "service_code": "72148",
+  "criterion": "6 weeks of conservative care, such as physical therapy or NSAIDs, with dates",
+  "weight": 30,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "R-LMR-03",
+  "version": "1.0",
+  "service_code": "72148",
+  "criterion": "Neurological finding, such as reduced reflex, weakness or positive straight leg raise",
+  "weight": 20,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "R-LMR-04",
+  "version": "1.0",
+  "service_code": "72148",
+  "criterion": "Prior imaging result, or a statement that none exists",
+  "weight": 10,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "R-LMR-05",
+  "version": "1.0",
+  "service_code": "72148",
+  "criterion": "Valid, specific ICD-10-CM code",
+  "weight": 15,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "R-LMR-RF",
+  "version": "1.0",
+  "service_code": "72148",
+  "criterion": "Red-flag exception: suspected cauda equina syndrome, progressive motor deficit, cancer history or spinal infection",
+  "weight": 0,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "R-TKA-01",
+  "version": "1.0",
+  "service_code": "27447",
+  "criterion": "Imaging-proven osteoarthritis",
+  "weight": 20,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "R-TKA-02",
+  "version": "1.0",
+  "service_code": "27447",
+  "criterion": "Functional limit",
+  "weight": 20,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "R-TKA-03",
+  "version": "1.0",
+  "service_code": "27447",
+  "criterion": "3 months of conservative care, with dates",
+  "weight": 20,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "R-TKA-04",
+  "version": "1.0",
+  "service_code": "27447",
+  "criterion": "No active infection",
+  "weight": 20,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "R-TKA-05",
+  "version": "1.0",
+  "service_code": "27447",
+  "criterion": "Valid laterality code that matches the chart",
+  "weight": 20,
+  "source_name": "Synthetic payer policy",
+  "source_url": "/data",
+  "effective_date": "2026-01-01",
+  "verified": "Synthetic"
+ },
+ {
+  "rule_id": "D-MA-STD",
+  "version": "1.0",
+  "service_code": "*",
+  "criterion": "Medicare Advantage standard request: 7 calendar days from receipt",
+  "weight": 0,
+  "source_name": "CMS-0057-F; 42 CFR 422.568(b)(1)",
+  "source_url": "https://www.ecfr.gov/current/title-42/section-422.568",
+  "effective_date": "2026-01-01",
+  "verified": "Checked at source, Dec 2026"
+ },
+ {
+  "rule_id": "D-MA-EXP",
+  "version": "1.0",
+  "service_code": "*",
+  "criterion": "Medicare Advantage expedited request: 72 hours from receipt",
+  "weight": 0,
+  "source_name": "CMS-0057-F; 42 CFR 422.572(a)",
+  "source_url": "https://www.ecfr.gov/current/title-42/section-422.572",
+  "effective_date": "2026-01-01",
+  "verified": "Checked at source, Dec 2026"
+ },
+ {
+  "rule_id": "D-ERISA-STD",
+  "version": "1.0",
+  "service_code": "*",
+  "criterion": "Employer plan pre-service claim: 15 calendar days; urgent claim: 72 hours",
+  "weight": 0,
+  "source_name": "29 CFR 2560.503-1(f)",
+  "source_url": "https://www.ecfr.gov/current/title-29/section-2560.503-1",
+  "effective_date": "2002-01-01",
+  "verified": "Checked at eCFR, Dec 2026"
+ },
+ {
+  "rule_id": "D-MA-APPEAL",
+  "version": "1.0",
+  "service_code": "*",
+  "criterion": "Medicare Advantage reconsideration: 65 calendar days from the notice date",
+  "weight": 0,
+  "source_name": "42 CFR 422.582(b)",
+  "source_url": "https://www.ecfr.gov/current/title-42/section-422.582",
+  "effective_date": "2025-01-01",
+  "verified": "Checked at eCFR, Dec 2026: 60 days from receipt plus 5-day presumed receipt"
+ },
+ {
+  "rule_id": "D-ERISA-APPEAL",
+  "version": "1.0",
+  "service_code": "*",
+  "criterion": "Employer plan appeal: 180 days from receipt of the denial",
+  "weight": 0,
+  "source_name": "29 CFR 2560.503-1(h)",
+  "source_url": "https://www.ecfr.gov/current/title-29/section-2560.503-1",
+  "effective_date": "2002-01-01",
+  "verified": "Checked at eCFR, Dec 2026"
+ },
+ {
+  "rule_id": "D-DRUG",
+  "version": "1.0",
+  "service_code": "*",
+  "criterion": "Not covered by CMS-0057-F. Use the plan's drug timeline",
+  "weight": 0,
+  "source_name": "CMS-0057-F (drugs excluded)",
+  "source_url": "https://www.cms.gov/initiatives/burden-reduction/overview/interoperability/frequently-asked-questions/prior-authorization-api/improving-prior-authorization-processes",
+  "effective_date": "2026-01-01",
+  "verified": "Checked by search of CMS and Texas Department of Insurance pages, Dec 2026"
+ },
+ {
+  "rule_id": "D-TX-GOLD",
+  "version": "1.0",
+  "service_code": "*",
+  "criterion": "Texas gold card review at 90% or higher approval for a service. State-regulated plans only; self-funded employer plans excluded",
+  "weight": 0,
+  "source_name": "Texas HB 3459; Texas Insurance Code ch. 4201",
+  "source_url": "https://www.tdi.texas.gov/health/hb3459.html",
+  "effective_date": "2021-09-01",
+  "verified": "Checked by search of CMS and Texas Department of Insurance pages, Dec 2026"
+ }
+]
